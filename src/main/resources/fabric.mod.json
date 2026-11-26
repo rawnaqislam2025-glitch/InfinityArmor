@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "infinityarmor",
+  "version": "1.0.0",
+  "name": "Infinity Armor",
+  "description": "Броня, дающая бессмертие",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "depends": {
+    "fabric": "*",
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.16.5",
+    "java": ">=8"
+  },
+  "mixins": ["infinityarmor.mixins.json"]
+}
